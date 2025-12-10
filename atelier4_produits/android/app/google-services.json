@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "960758095227",
+    "project_id": "ai-road-a39ce",
+    "storage_bucket": "ai-road-a39ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960758095227:android:c9240703db8af2b9fcb1de",
+        "android_client_info": {
+          "package_name": "AI.Road"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnzKnFifwHCGDXqLCA9NdatlzfdDRJi_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960758095227:android:48e5a4de16f40a25fcb1de",
+        "android_client_info": {
+          "package_name": "com.example.atelier4_produits"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnzKnFifwHCGDXqLCA9NdatlzfdDRJi_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
